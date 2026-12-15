@@ -31,3 +31,7 @@ SpeedTranscript 是一款在线录音转文字工具，适用于语音备忘录�
 ---
 
 **Website / 官网：** [https://speedtranscript.com](https://speedtranscript.com)
+
+## Guides / 教程
+
+- [Offline transcription on Mac](articles/offline-transcription-on-mac/README.en.md) · [Mac 离线录音转文字](articles/offline-transcription-on-mac/README.md)
